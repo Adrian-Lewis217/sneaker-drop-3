@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdrop.models;
+package com.pluralsight.sneakerdrops.models;
 
 import java.math.BigDecimal;
 

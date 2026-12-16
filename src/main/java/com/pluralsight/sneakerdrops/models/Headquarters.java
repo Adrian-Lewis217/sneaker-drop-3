@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdrop.models;
+package com.pluralsight.sneakerdrops.models;
 
 // Where a brand has its main office. A Brand holds one of these,
 // so in the JSON it appears as an object inside the brand object.

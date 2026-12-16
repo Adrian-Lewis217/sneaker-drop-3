@@ -7,8 +7,10 @@ import org.springframework.stereotype.Service;
 import java.util.ArrayList;
 import java.util.List;
 
+// Holds the work on brands. Spring creates one BrandService and hands it to the BrandController.
 @Service
 public class BrandService {
+
     private final List<Brand> brands = new ArrayList<>();
 
     public BrandService() {
@@ -18,7 +20,7 @@ public class BrandService {
         brands.add(new Brand(4, "Fila", new Headquarters("Seoul", "South Korea")));
     }
 
-    public List<Brand> getAll(){
+    public List<Brand> getAll() {
         return brands;
     }
 }

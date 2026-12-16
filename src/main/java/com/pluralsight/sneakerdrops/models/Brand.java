@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdrop.models;
+package com.pluralsight.sneakerdrops.models;
 
 // A company that makes sneakers. Its headquarters field is an object,
 // so the JSON of a brand carries a "headquarters" object inside it.

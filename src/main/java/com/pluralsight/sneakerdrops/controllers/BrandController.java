@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdrop.controllers;
+package com.pluralsight.sneakerdrops.controllers;
 
 import com.pluralsight.sneakerdrops.models.Brand;
 import com.pluralsight.sneakerdrops.services.BrandService;
