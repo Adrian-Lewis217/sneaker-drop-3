@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdrops.service;
+package com.pluralsight.sneakerdrops.services;
 
 import com.pluralsight.sneakerdrops.models.Catalog;
 import org.springframework.stereotype.Service;
@@ -9,10 +9,10 @@ import org.springframework.stereotype.Service;
 @Service
 public class CatalogService {
 
-    private final SneakerService sneakerService;
+    private final com.pluralsight.sneakerdrops.service.SneakerService sneakerService;
     private final BrandService brandService;
 
-    public CatalogService(SneakerService sneakerService, BrandService brandService) {
+    public CatalogService(com.pluralsight.sneakerdrops.service.SneakerService sneakerService, BrandService brandService) {
         this.sneakerService = sneakerService;
         this.brandService = brandService;
     }
