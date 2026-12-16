@@ -1,8 +1,13 @@
 package com.pluralsight.sneakerdrops.models;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
 import java.math.BigDecimal;
 
 // One sneaker for sale. Spring turns each object into one JSON object, through the getters.
+@Entity
+@Table(name = "sneakers")
 public class Sneaker {
 
     private int sneakerId;
